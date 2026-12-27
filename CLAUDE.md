@@ -7,7 +7,8 @@ This repo is public and doubles as the Home Assistant app repository.
 ## Status
 
 - 1.0.0 is written and its tests pass against a simulated Discord (checked on Windows with Node 26).
-- Not yet confirmed: the Docker build, running on the Blue, and real Discord. Update this section once they are.
+- Confirmed 2026-12-27: the Docker build, starting on the Blue, and connecting to real Discord.
+- Not yet confirmed on real Discord: slash commands, pings, the live message, recaps and game detection. Update this section once they are.
 
 ## Commands
 
