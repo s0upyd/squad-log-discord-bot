@@ -66,6 +66,8 @@ Replies to commands are only visible to whoever used them.
 | Missing permissions | Give the bot those permissions in that channel |
 | Seen in voice but not tracked | Add that name to Tracked games if you want it counted |
 
+**The message mentions people but nobody gets a notification.** Discord doesn't notify you about a channel you're looking at, and it doesn't send pushes to phones while the desktop app is in use. Pings arrive as normal when you're away from Discord or it's idle. To test, close Discord on the PC and wait for the push on your phone. A mention that worked shows with a yellow highlight.
+
 If Squad Log isn't in the app store, check the repository address, then look in **Settings > System > Logs > Supervisor**.
 
 ## Updating
