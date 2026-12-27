@@ -101,7 +101,8 @@ Don't rename the `squad_log` slug or move the repo to a new address: Home Assist
 ## Next
 
 1. **First install:** confirm the build, slash commands, pings and game detection on real Discord. Check the names Discord reports for each tracked game.
-2. **Quick wins:** rotating awards (last to arrive, longest without leaving, last to leave), then "On this day" using old moments.
-3. **Slay the Spire 2 stats:** each finished run is a JSON `.run` file in `%APPDATA%\SlayTheSpire2\steam\<SteamID>\profile1\saves\history` (modded: `...\<SteamID>\modded\profile1\saves\history`). Planned as a small C# app on the owner's PC that sends results to the bot over the home network with a shared key. Only runs from during a voice session are sent, plus a manual "Share last run". First check whether a co-op file includes every player.
-4. **Fortnite stats:** same PC app, using FortniteReplayDecompressor. Test it on a current replay first.
-5. **Later ideas:** Squad Wrapped, game picker, tonight's challenge, entrance sounds, Project Zomboid graveyard, themed write-ups.
+2. **Solo join that nobody answered (undecided, ask the owner):** now the live message says "Nobody on right now" when the person leaves, then it is deleted after the end wait, so tapping the old ping later shows nothing. Options: (a) silently edit it to "Sam was on 19:02 to 19:20. Nobody joined." and keep it (recommended), (b) the same, but delete it after a few hours, (c) a real "nobody's around" ping, with the join ping's cooldown and quiet hours, only to those who were pinged. Advised against (c) as noise. Needs a test in `tests/rules.test.ts` and a version bump.
+3. **Quick wins:** rotating awards (last to arrive, longest without leaving, last to leave), then "On this day" using old moments.
+4. **Slay the Spire 2 stats:** each finished run is a JSON `.run` file in `%APPDATA%\SlayTheSpire2\steam\<SteamID>\profile1\saves\history` (modded: `...\<SteamID>\modded\profile1\saves\history`). Planned as a small C# app on the owner's PC that sends results to the bot over the home network with a shared key. Only runs from during a voice session are sent, plus a manual "Share last run". First check whether a co-op file includes every player.
+5. **Fortnite stats:** same PC app, using FortniteReplayDecompressor. Test it on a current replay first.
+6. **Later ideas:** Squad Wrapped, game picker, tonight's challenge, entrance sounds, Project Zomboid graveyard, themed write-ups.
