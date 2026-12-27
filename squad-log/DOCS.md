@@ -6,7 +6,7 @@ Notices when we turn up in Discord voice, tells whoever's missing, and posts a r
 
 1. Go to <https://discord.com/developers/applications>, choose **New Application** and name it Squad Log.
 2. On **General Information**, copy the **Application ID**.
-3. On **Bot**, turn on **Presence Intent** and **Server Members Intent**, then save.
+3. On **Bot**, turn on **Presence Intent** and **Server Members Intent**, then choose **Save Changes** in the bar at the bottom of the page. Reload the page to check they stayed on.
 4. Still on **Bot**, choose **Reset Token** and copy the token. It's only shown once. Treat it like a password.
 5. Open this link with your Application ID in place of `APP_ID`, choose your server and approve:
 
