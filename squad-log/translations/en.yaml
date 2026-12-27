@@ -1,0 +1,34 @@
+configuration:
+  token:
+    name: Bot token
+    description: From the Bot page of your app in the Discord Developer Portal. Keep it secret.
+  channel:
+    name: Channel name
+    description: Text channel the bot posts in, without the #.
+  games:
+    name: Tracked games
+    description: Game names as Discord shows them. Capitals and punctuation don't matter.
+  ping_cooldown_minutes:
+    name: Ping cooldown (minutes)
+    description: One person turning up won't ping the others more often than this.
+  quiet_start:
+    name: Quiet hours start
+    description: 24-hour time, such as 23:00. Posts still appear, but nobody is pinged.
+  quiet_end:
+    name: Quiet hours end
+    description: 24-hour time. Set the same as the start to turn quiet hours off.
+  end_wait_minutes:
+    name: End-of-session wait (minutes)
+    description: How long voice must be empty before the recap is posted.
+  min_session_minutes:
+    name: Shortest session (minutes)
+    description: Anything shorter gets no recap, unless someone added a moment.
+  timezone:
+    name: Time zone
+    description: Such as Europe/London.
+  player_ids:
+    name: Player IDs (optional)
+    description: Discord user IDs separated by commas. Leave empty to include everyone on the server.
+  server_id:
+    name: Server ID (optional)
+    description: Only needed if the bot has been added to more than one server.
